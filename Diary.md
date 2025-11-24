@@ -15,3 +15,18 @@ Started reading about certain tools that might be needed for running an applicat
 - SDL2 (C Graphical Library)
 - UFW
  
+## Week 2 
+
+When a simple hello world program was successfully compiled on my desktop and run on the Pi 5, complexity begins.  
+Introduced to SDL2 and creating a running window that will later include graphics and maybe some simple API.  
+Alot of "problems" occured when a library has to be compiled and statically linked to the binary that is supposed to be run on the Pi.  
+Encountering copies of systems to target them while compiling.
+
+### Tags:
+- Setup REPO on personal GitHub
+- CMake / Makefiles
+- Linking/compiling libraries
+- System copies of file systems on different architecturesw with rsynzc
+- Restrucutre the build for x86 
+- Have to include building in sysroot for ARM
+
