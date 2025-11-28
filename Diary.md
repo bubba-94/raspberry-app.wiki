@@ -30,3 +30,15 @@ Encountering copies of systems to target them while compiling.
 - Restrucutre the build for x86 
 - Have to include building in sysroot for ARM
 
+## Week 3
+
+Start the week with some refreshments of the basics in C++ and later carry on with the cross compilation for Raspberry Pi 5.  
+A succesful compilation for both aarch64 and x86. Realizing that the SDL2 library provides another library for PNG hadnling requires another library.
+After two days of VAB ready to tackle SDL2_image lib for posting a PNG/JPEG in the window.
+
+### Tags:
+- Cross compilation
+- CMake
+- learn.cpp
+- ARM64
+- SDL2_image lib
